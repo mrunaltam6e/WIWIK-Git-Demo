@@ -2,3 +2,13 @@ body {
     font-family: sans-serif;
     padding: 20px;
 }
+/* ADD THIS NEW BLOCK OF CODE */
+.contact-btn {
+    background-color: royalblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px; /* Added for a friendlier look */
+    font-size: 16px;
+}
